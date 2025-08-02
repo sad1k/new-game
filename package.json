@@ -1,0 +1,16 @@
+{
+  "name": "new-game",
+  "version": "1.0.0",
+  "description": "A PhaserJS sandbox game",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx http-server -p 8000"
+  },
+  "keywords": ["phaser", "game", "javascript"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
